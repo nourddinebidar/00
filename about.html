@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Nexora Digital</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0d0d0d;
+        }
+        .font-serif {
+            font-family: 'Cinzel', serif;
+        }
+        .gold-text {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-bg {
+            background: linear-gradient(135deg, #bf953f 0%, #8a6421 100%);
+        }
+        .gold-bg-hover:hover {
+            background: linear-gradient(135deg, #d4af37 0%, #aa771c 100%);
+        }
+    </style>
+</head>
+<body class="text-stone-300 antialiased flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-[#0d0d0d]/90 backdrop-blur-md border-b border-stone-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-24 items-center">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2">
+                    <span class="font-serif font-bold text-2xl tracking-wider gold-text">NEXORA</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-widest uppercase">
+                    <a href="index.html" class="text-stone-400 hover:text-white hover:border-b hover:border-amber-500 pb-1 transition-all duration-300">Home</a>
+                    <a href="services.html" class="text-stone-400 hover:text-white hover:border-b hover:border-amber-500 pb-1 transition-all duration-300">Services</a>
+                    <a href="pricing.html" class="text-stone-400 hover:text-white hover:border-b hover:border-amber-500 pb-1 transition-all duration-300">Pricing</a>
+                    <a href="about.html" class="text-amber-500 border-b border-amber-500 pb-1 transition-all duration-300">About</a>
+                    <a href="contact.html" class="text-stone-400 hover:text-white hover:border-b hover:border-amber-500 pb-1 transition-all duration-300">Contact</a>
+                    <a href="blog.html" class="text-stone-400 hover:text-white hover:border-b hover:border-amber-500 pb-1 transition-all duration-300">Blog</a>
+                </div>
+
+                <!-- Action Button -->
+                <div class="flex items-center">
+                    <a href="https://wa.me/212647620876" target="_blank" class="gold-bg gold-bg-hover text-black text-xs md:text-sm font-bold tracking-widest uppercase px-6 py-3 rounded-none transition-all duration-300 flex items-center gap-2 shadow-lg shadow-amber-500/20">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Let's Talk
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="py-16 md:py-24 bg-[#080808] border-b border-stone-900 text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <span class="text-xs font-bold tracking-widest uppercase text-amber-500 mb-4 block">Our Story</span>
+            <h1 class="font-serif text-3xl md:text-5xl font-bold text-white tracking-wider">About Nexora Digital</h1>
+            <div class="h-0.5 w-20 bg-gradient-to-r from-amber-500 to-amber-700 mx-auto mt-6"></div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="py-20 flex-1">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="prose prose-invert max-w-none space-y-8 text-stone-400 leading-relaxed text-base md:text-lg">
+                <p>
+                    <strong class="text-white text-xl font-serif tracking-wide block mb-2">Our Mission</strong>
+                    At <span class="gold-text font-serif font-bold">NEXORA</span>, we are determined to push the boundaries of digital presence. We recognized early on that beautiful websites alone do not sustain businesses; customer interaction and conversion do. 
+                </p>
+                <p>
+                    Based in Morocco, our operations specialize in local lead generation frameworks. We aim to help local service providers, retail companies, and individual professionals build direct relationships with their users efficiently.
+                </p>
+                
+                <div class="border border-stone-900 bg-[#0a0a0a] p-8 my-12 relative">
+                    <div class="absolute inset-0 bg-amber-500/5 -z-10"></div>
+                    <p class="italic text-stone-300 text-center">
+                        "In an evolving consumer landscape, direct interaction through WhatsApp closes client acquisition loops faster than traditional contact forms."
+                    </p>
+                </div>
+
+                <p>
+                    <strong class="text-white text-xl font-serif tracking-wide block mb-2">Why Nexora?</strong>
+                    We leverage deep market analysis, modern design trends, and custom integration architecture to bring your project directly into profitable territory. Let's create something remarkable together.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-stone-600 py-12 border-t border-stone-900 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <span class="font-serif font-bold text-xl tracking-wider gold-text">NEXORA</span>
+                </div>
+                
+                <!-- Links -->
+                <div class="flex flex-wrap justify-center gap-6 text-xs uppercase font-semibold tracking-widest">
+                    <a href="index.html" class="hover:text-amber-500 transition-colors">Home</a>
+                    <a href="services.html" class="hover:text-amber-500 transition-colors">Services</a>
+                    <a href="pricing.html" class="hover:text-amber-500 transition-colors">Pricing</a>
+                    <a href="about.html" class="hover:text-amber-500 transition-colors">About</a>
+                    <a href="contact.html" class="hover:text-amber-500 transition-colors">Contact</a>
+                    <a href="blog.html" class="hover:text-amber-500 transition-colors">Blog</a>
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-xs tracking-wider">
+                    &copy; 2026 Nexora Digital. Crafted for Growth.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
